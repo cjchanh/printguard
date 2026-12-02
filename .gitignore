@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.DS_Store
+out/
+sim_out/
+*.gcode
+*.3mf
+!examples/*.gcode
+!examples/*.3mf

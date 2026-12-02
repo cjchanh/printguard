@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "printguard"
+version = "0.1.0"
+description = "Fast 2.5D G-code physics, 4-zone toolhead collision simulator, hollow-frame bed packer, and pre-print auto-fixer with 1-click Google Colab support."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "PrintGuard Contributors" }]
+keywords = ["3d-printing", "gcode", "3mf", "bambu", "simulator", "collision-detection", "colab"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Manufacturing",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+viz = ["numpy>=1.24", "pillow>=10.0"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+printguard = "printguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
